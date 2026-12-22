@@ -1,0 +1,87 @@
+Ambiguous|хоёрдмол утгатай|Нэгээс олон янзаар ойлгож болох зүйл.|The ending is ambiguous.
+Substantial|нэлээд их, дорвитой|Хэмжээ, ач холбогдол нь багагүй.|a substantial change
+Undermine|үндэслэлийг сулруулах|Баримт нь дүгнэлтэд эргэлзэх шалтгаан болно.|New evidence undermines the claim.
+Corroborate|давхар батлах|Өөр эх сурвалж ижил дүгнэлтийг дэмжинэ.|The records corroborate her account.
+Infer|баримтад тулгуурлан дүгнэх|Шууд хэлээгүй санааг өгөгдсөн мэдээллээс гаргана.|What can we infer from the text?
+Concede|аргагүй хүлээн зөвшөөрөх|Өмнө нь маргаж байсан зүйлээ зөв гэж хүлээх.|He conceded that the data were incomplete.
+Plausible|үнэмшилтэй|Үнэн байх боломжтой ч бүрэн нотлогдоогүй.|a plausible explanation
+Mitigate|бууруулах, зөөлрүүлэх|Сөрөг нөлөөг багасгах.|Trees mitigate the effects of heat.
+Scarce|ховор, хомс|Хэрэгцээг хангахад хүрэлцэхгүй.|Water is scarce in the desert.
+Subsequent|дараагийн|Өмнөх үйл явдлын дараа болсон.|a subsequent study
+Prevalent|өргөн тархсан|Олон газар эсвэл олон хүнд тохиолдох.|a prevalent belief
+Nevertheless|гэсэн хэдий ч|Өмнөх санаанаас хүлээсэн үр дүнгийн эсрэг зүйлийг хэлнэ.|It was cold. Nevertheless, we went out.
+Consequently|үүнээс болж, иймээс|Өмнөх үйл явдлын үр дагаврыг танилцуулна.|Roads froze. Consequently, schools closed.
+In contrast|харин, үүнээс ялгаатай нь|Хоёр зүйлийн ялгааг онцолно.|In contrast, the second group improved.
+Moreover|түүнчлэн|Өмнөх санааг дэмжих шинэ зүйл нэмнэ.|Moreover, the method is cheaper.
+Empirical|ажиглалт, туршилтад тулгуурласан|Таамгаар бус хэмжиж, ажиглаж олсон баримт.|empirical evidence
+Contradict|зөрчилдөх, няцаах|Хоёр мэдээлэл зэрэг үнэн байх боломжгүйг харуулна.|The results contradict the prediction.
+Tentative|урьдчилсан, эцэслээгүй|Шинэ мэдээллээр өөрчлөгдөж болох дүгнэлт.|a tentative conclusion
+Advocate|дэмжих, уриалах|Санаа, арга хэмжээг хэрэгжүүлэхийг олон нийтэд санал болгоно.|They advocate shorter meetings.
+Distinguish|ялгаж таних|Ялгаатай шинжийг нь олж харна.|Distinguish fact from opinion.
+Elaborate|дэлгэрүүлж тайлбарлах|Нэг санааг нэмэлт баримт, жишээгээр тодруулна.|Could you elaborate on that idea?
+Impartial|тал үл баримталсан|Аль нэг талд давуу байдал олгохгүй.|an impartial judge
+Meticulous|маш нямбай|Жижиг зүйл бүрийг анхаардаг.|meticulous notes
+Profound|гүн гүнзгий|Хүчтэй, өргөн нөлөө үзүүлсэн.|a profound effect
+Underlying|үндсэн, цаана нь буй|Шууд харагдахгүй ч нөлөөлж буй шалтгаан.|the underlying cause
+Viable|хэрэгжих боломжтой|Бодит нөхцөлд үр дүн өгөх боломжтой.|a viable solution
+Yield|үр дүн өгөх|Судалгаа, туршилтаас тодорхой үр дүн гарах.|The study yielded surprising results.
+Refute|баримтаар няцаах|Тухайн дүгнэлт буруу болохыг харуулна.|The data refute that argument.
+Concise|товч тодорхой|Илүү үггүйгээр гол санааг бүрэн хэлнэ.|a concise summary
+Arbitrary|дурын, тодорхой үндэслэлгүй|Тогтсон зарчимд тулгуурлаагүй сонголт.|an arbitrary choice
+Claim|дэвшүүлсэн санаа|Үнэн эсэхийг нь баримтаар шалгаж болох санаа.|The study supports her claim.
+Evidence|нотолгоо|Аливаа санааг батлахад ашиглаж болох баримт, тоо, жишээ.|The footprints are evidence of a visit.
+Support|батлах, дэмжих|Асуултад дурдсан санаа үнэн гэдгийг харуулах.|Which finding supports the claim?
+Conclude|дүгнэх|Өгсөн мэдээлэлд тулгуурлан дүгнэлт хийх.|What can we conclude from the table?
+Transition|өгүүлбэр, санааг холбох үг хэллэг|Хоёр санаа ямар холбоотойг илтгэнэ.|However introduces a contrast.
+Logical|утгын хувьд нийцтэй|Өмнөх ба дараах санаатай зөрчилдөхгүй, учир шалтгаантай.|a logical explanation
+Precise|оновчтой, нарийн|Хэлэх гэсэн санааг яг таг илэрхийлсэн.|a precise description
+Convention|хэвшсэн дүрэм, хэм хэмжээ|Хэлний тухайд нийтээр дагаж мөрддөг бичгийн дүрэм.|the conventions of Standard English
+Relevant|хамааралтай|Асуултад хариулахад шууд хэрэг болох.|Choose the relevant notes.
+Emphasize|онцлох|Уншигчийн анхаарлыг тодорхой нэг санаанд хандуулах.|The notes emphasize the date.
+Purpose|зорилго|Зохиогч яах гэж энэ эхийг бичсэнийг хэлнэ.|The purpose is to explain a process.
+Indicate|илтгэх, заах|Тухайн үг, дохио, тоон утга юуг харуулж байгааг хэлнэ.|The arrows indicate direction.
+Main idea|гол санаа|Эхийг бүхэлд нь нэг өгүүлбэрээр илэрхийлсэн санаа.|What is the main idea of the text?
+Finding|судалгааны үр дүн|Ажиглалт, туршилтаар олж мэдсэн зүйл.|an unexpected finding
+Subject|өгүүлэгдэхүүн|Өгүүлбэрт хэний, юуны тухай өгүүлж байгааг заана.|In “The birds sing”, “birds” is the subject.
+Verb|үйл үг|Үйл хөдлөл эсвэл төлөв байдлыг илэрхийлдэг үг.|The verb “was” is in the past tense.
+Clause|өгүүлбэрийн хэсэг|Өөрийн гэсэн өгүүлэгдэхүүн, өгүүлэхүүнтэй хэсэг.|“The train stopped” is an independent clause.
+Pronoun|төлөөний үг|Нэр үгийг давтаж хэлэхийн оронд хэрэглэж болно.|We saw Sara and greeted her.
+Modifier|тодотгож буй үг, хэллэг|Өөр үгийн утгыг тодруулж өгдөг.|In “a red coat”, “red” describes the coat.
+Contrast|ялгаа, эсрэгцэл|Хоёр зүйл юугаараа ялгаатайг харуулна.|By contrast, the valley was warm.
+Structure|бүтэц|Өгүүлбэрийн гишүүд эсвэл эхийн санаануудыг хэрхэн дараалуулж холбосныг хэлнэ.|the structure of a passage
+Optimistic|өөдрөг|Зохион бүтээгч олон удаа бүтэлгүйтсэн ч загвар нь эцэстээ амжилтад хүрнэ гэдэгт итгэсээр байжээ.|Despite years of setbacks, the inventor remained optimistic, confident that her design would eventually succeed.
+Lucid|ойлгомжтой, тодорхой|Энэ сэдвийг анх удаа үзэж байгаа оюутнууд хүртэл тайлбарыг шууд ойлгожээ.|The professor’s explanation was so lucid that even students new to the subject understood it immediately.
+Fragile|хэврэг, амархан гэмтдэг|Гар бичмэлийг барихдаа бээлий өмсөж, өрөөний дулаан, чийгшлийг хүртэл тохируулж байна. Ийм арчилгаа юунаас болж хэрэгтэйг бодоорой.|The ancient manuscript is extremely fragile; researchers must handle it with gloves in a climate-controlled room.
+Skeptical|эргэлзсэн|Мөрдөгч эхний тайлбарт шууд итгэлгүй, гэрчийн ярианы нарийн ширийн бүрийг лавлажээ.|Rather than accepting the first explanation, the detective remained skeptical, questioning every detail of the witness’s story.
+Volatile|огцом өөрчлөгддөг|Агаарын хэм ганц өдрийн дотор гучин хэмээр хэлбэлзэж болно гэжээ.|The region’s weather is volatile: temperatures can swing by thirty degrees in a single day.
+Identical|яг адилхан|Генийн хувьд холын төрөл боловч харахад бараг ялгаагүй гэсэн эсрэгцэл байна. «Nearly identical» гэвэл «бараг адилхан» гэсэн үг.|Although the two species look nearly identical, genetic tests show they are only distantly related.
+Unanimous|санал нэгтэй|Хорооны арван хоёр гишүүн бүгд дэмжсэн тул санал зөрсөн хүн байсангүй.|The committee’s decision was unanimous: all twelve members voted in favor.
+Rudimentary|анхан шатны, энгийн|«But» гэдэг үг эхний ноорог болон хожмын нарийн хийцтэй зургуудыг эсрэгцүүлж байна.|The artist’s early sketches were rudimentary, but her later paintings showed remarkable skill and detail.
+Persuasive|үнэмшилтэй|Илтгэгч санаа бүрээ хэд хэдэн судалгааны тоо баримтаар баталсан нь хүмүүсийг итгүүлэхэд тустай.|The speaker’s argument was persuasive; she supported each claim with data from several studies.
+Negligible|үл ялиг|Замын түгжрэл бараг өөрчлөгдөөгүй тул шинэ бодлогын нөлөө тун бага байжээ.|The new traffic policy had only a negligible effect; congestion barely changed.
+Obsolete|хэрэгцээнээс гарсан|Шинэ хурдны зам тавьснаар урьд нь чухал байсан гүүрийг ашиглах шаардлагагүй болжээ.|The old bridge, once essential to the town, became obsolete after the new highway was built and traffic stopped using the old route.
+Exhausted|туйлдсан|Арван хоёр цаг өгссөн аялагчид отогтоо ирмэгцээ унтсанаас хэр их ядарсныг нь харж болно.|The hikers were exhausted after the twelve-hour climb and fell asleep as soon as they reached camp.
+Insatiable|ханаж цаддаггүй|Одон орноос эртний түүх хүртэлх олон сэдвээр уншдаг нь улам ихийг мэдэх хүсэл нь барагддаггүйг харуулна.|Her insatiable curiosity led her to read about everything from astronomy to ancient history.
+Diverse|олон янзын|Үлэг гүрвэлийн чулуужсан үлдэгдлээс орчин үеийн баримал хүртэл тэс өөр зүйлс нэг цуглуулгад багтжээ.|The museum’s collection is remarkably diverse, ranging from dinosaur fossils to modern sculpture.
+Alleviate|багасгах, намжаах|Хотын дарга аюулгүй байдлын арга хэмжээг тайлбарлахдаа оршин суугчдын санааг амраахыг зорьжээ.|The mayor tried to alleviate residents’ concerns by explaining the safety measures in detail.
+Depicts|дүрслэн харуулдаг|Кинонд цаачдын өглөөнөөс үдэш хүртэл хийдэг ажлыг үзүүлнэ. «Showing» гэдэг үг хоосон зайд орох үйл үгийн утгыг давтан тайлбарлаж байна.|The documentary depicts the daily life of reindeer herders, showing their routines from dawn to dusk.
+Unexpected|санаанд оромгүй|Киноны төгсгөл бараг бүх үзэгчийг гайхшируулсан учир тэд үүнийг урьдчилан таагаагүй байжээ.|Critics praised the film’s unexpected ending, which surprised nearly everyone in the audience.
+Dwindled|аажмаар цөөрсөн|Залуус нийслэл рүү ажил хийхээр нүүж, хотод үлдэх хүний тоо жил ирэх тусам багасжээ.|The town’s population has dwindled as young people move to the capital for work and fewer people remain each year.
+Compromise|харилцан буулт, тохиролцоо|Хоёр тал хоёулаа хүссэн зүйлийнхээ заримаас татгалзаж байж тохиролцжээ.|The negotiators reached a compromise: each side gave up something it wanted.
+Blunt|илэн далангүй, шулуухан|Дасгалжуулагч алдаа бүрийг тойруулалгүй хэлсэн ч хэлсэн зүйл нь шударга байжээ.|The coach’s feedback was blunt but fair, pointing out every mistake the team made.
+Strong|баттай, үнэмшилтэй|Олон зуун байшинг холбосон гудамжны үлдэгдэл олдсон нь энд том хот байсныг батлах дорвитой баримт юм.|Archaeologists uncovered streets connecting hundreds of homes. These ruins provide strong evidence that a large city once stood here.
+Encouraged|уриалсан, дэмжсэн|Профессор шинжлэх ухаан эргэлзээнээс эхэлдэг гэж үздэг тул оюутнуудаа аливаа таамгийг асууж нягтлахад уриалжээ.|The professor encouraged her students to question every assumption, insisting that good science begins with doubt.
+Sociable|нийтэч|Ах нь үдэшлэгт дуртай бол Бат оройг ном уншиж тайван өнгөрөөх дуртай. «Unlike» энэ ялгааг тодотгож байна.|Unlike his sociable brother, who loved parties, Bat preferred quiet evenings with a book.
+Rejected|татгалзсан|«Far too expensive» гэдэг нь «хэтэрхий өндөр өртөгтэй» гэсэн утгатай. Энэ нь зөвлөл саналыг хүлээж аваагүй шалтгаан юм.|The proposal was rejected by the board because it was far too expensive.
+Flawless|өөгүй, алдаа мадаггүй|Хийлч нэг ч нот алдаагүй гэдэг нь тоглолтын чанарыг шууд тайлбарлажээ.|The violinist’s performance was flawless; not a single note was out of place.
+Impassable|нэвтрэх аргагүй|Шуурганы дараа автобуснууд холуур тойрч явахаас өөр аргагүй болжээ. Ердийн замаараа явах боломжгүй болсныг эндээс мэдэж болно.|The road was impassable after the storm, so the buses had to take a longer route.
+Challenged|эргэлзээ төрүүлсэн, няцаах үндэслэл болсон|Өмнөх онолоор нуурыг залуу гэж үздэг байсан ч шинэ хэмжилтээр илүү эрт үүссэн нь тогтоогджээ.|The researcher dated the lake to over a million years ago. Her findings challenged earlier theories, which had assumed the lake was much younger.
+Resilient|тэсвэртэй|Хэдэн сараар бороо орохгүй байсан ч эдгээр ургамал амьд үлддэг гэжээ.|Many desert plants are resilient, able to survive months without rain.
+Remote|алслагдсан|Тосгонд уулын нарийн жимээр л хүрч болдог нь байршлыг нь тодорхойлоход тусална.|The village is remote, reachable only by a narrow mountain trail.
+Explicit|тов тодорхой|Бүгд юу хийхээ эргэлзээгүй мэдэж байсан нь багшийн заавар хэр ойлгомжтой байсныг харуулна.|The teacher’s instructions were explicit, so no one was unsure about what to do.
+Cautiously|болгоомжтой|Аялагчид хөлөө бүтэн тавихаасаа өмнө чулуу бүрийг хөдөлж байгаа эсэхийг шалгажээ.|The hikers proceeded cautiously, testing each rock before putting their full weight on it.
+Radical|эрс шинэ, хэвшсэн ойлголтоос хол зөрсөн|Өмнө баримталж ирсэн үзлийг үндсээр нь өөрчлөхөөр санаа байсан учраас хамт олон нь анх хүлээж аваагүй байна.|Her claim overturned a century of accepted thinking. At first, colleagues dismissed her radical claim, but it was later supported by dozens of experiments.
+Integral|салшгүй|Оршин суугчид наадамгүй зуныг төсөөлж чадахгүй байгаа нь наадам хотын амьдралд ямар байр суурьтайг харуулна.|The festival has become an integral part of the town’s identity; residents cannot imagine a summer without it.
+Rigorous|өндөр шаардлагатай, шахуу|Тамирчин бэлтгэлээсээ өөр зүйлд цаг гаргах боломж бараг үгүй байжээ.|The athlete’s rigorous training schedule left little time for anything else.
+Carefully|нягт нямбай, хянамгай|Ганц буруу үг ч зочдыг гомдоож мэдэх тул дипломатч хэлэх үг бүрээ бодож сонгожээ.|The diplomat chose her words carefully, aware that any mistake could offend the visiting delegation.
+Lengthy|урт, дэлгэрэнгүй|Хорооны гишүүд тайланг уншиж дуусгахад бүтэн гурван өдөр зарцуулсан гэжээ.|The report was so lengthy that it took the committee three days to read.

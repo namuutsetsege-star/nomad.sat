@@ -1,0 +1,396 @@
+{
+  "plan": [
+    [
+      "Оношлогоо: Bluebook дээр бүтэн практик тест",
+      "Оношлогоо: тестийн алдаануудаа ангил"
+    ],
+    [
+      "Шугаман тэгшитгэл ба налалт",
+      "Subject–verb agreement"
+    ],
+    [
+      "Шугаман функцийн текст бодлого",
+      "Цэг таслал: ; ба :"
+    ],
+    [
+      "Тэгшитгэлийн систем",
+      "Transitions"
+    ],
+    [
+      "Шугаман тэнцэтгэл биш",
+      "Words in context: 15 асуулт"
+    ],
+    [
+      "Desmos дасгал: 20 бодлого",
+      "Main idea: 10 текст"
+    ],
+    [
+      "Долоо хоногийн давталт + Math сорил",
+      "Долоо хоногийн давталт + R&W сорил"
+    ],
+    [
+      "Хувь ба харьцаа",
+      "Comma splice ба run-on"
+    ],
+    [
+      "Нэгж хөрвүүлэлт ба хурд",
+      "Rhetorical synthesis (notes)"
+    ],
+    [
+      "Квадрат функц ба орой",
+      "Command of evidence"
+    ],
+    [
+      "Квадрат тэгшитгэл, дискриминант",
+      "Text structure ба purpose"
+    ],
+    [
+      "Экспоненциал загвар",
+      "Inferences"
+    ],
+    [
+      "Полином ба рационал илэрхийлэл",
+      "Modifier ба pronoun"
+    ],
+    [
+      "Модуль 1: цаг хэмжиж дадлага",
+      "Модуль 1: цаг хэмжиж дадлага"
+    ],
+    [
+      "Статистик: дундаж, медиан, тархалт",
+      "Поэз ба уран зохиолын текст"
+    ],
+    [
+      "Магадлал ба хүснэгт",
+      "Хос текст (cross-text)"
+    ],
+    [
+      "Тойрог ба тойргийн тэгшитгэл",
+      "График/хүснэгттэй текст"
+    ],
+    [
+      "Гурвалжин, тригонометр",
+      "Апостроф ба эзэмшил"
+    ],
+    [
+      "Талбай, эзэлхүүн",
+      "Цаг, хэлбэр (verb tense)"
+    ],
+    [
+      "Хэцүү бодлого: Question Bank «Hard»",
+      "Хэцүү асуулт: Question Bank «Hard»"
+    ],
+    [
+      "Алдааны дэвтэр давтах",
+      "Алдааны дэвтэр давтах"
+    ],
+    [
+      "Практик тест №2 (Bluebook)",
+      "Практик тест №2 — алдаа ангилах"
+    ],
+    [
+      "Сул сэдэв 1",
+      "Сул сэдэв 1"
+    ],
+    [
+      "Сул сэдэв 2",
+      "Сул сэдэв 2"
+    ],
+    [
+      "Desmos хурдны дасгал",
+      "Хурдны дасгал: 27 асуулт / 32 мин"
+    ],
+    [
+      "Практик тест №3",
+      "Практик тест №3 — шинжилгээ"
+    ],
+    [
+      "Сүүлийн алдааны давталт",
+      "Сүүлийн алдааны давталт"
+    ],
+    [
+      "Практик тест №4 (тестийн нөхцөлд)",
+      "Практик тест №4 — шинжилгээ"
+    ],
+    [
+      "Томьёоны хуудас хөнгөн давталт",
+      "Грамматикийн хураангуй хөнгөн давталт"
+    ],
+    [
+      "Амралт, бэлтгэлээ шалга, эрт унт",
+      "Амралт, бэлтгэлээ шалга, эрт унт"
+    ]
+  ],
+  "guides": [
+    {
+      "id": "g1",
+      "tag": "Math",
+      "title": "Math томьёоны хуудас",
+      "body": "<ul><li>Налалт: m = (y₂ − y₁)/(x₂ − x₁), x₁ ≠ x₂</li><li>Квадрат тэгшитгэлийн томьёо: x = (−b ± √(b² − 4ac)) / (2a)</li><li>Дискриминант b² − 4ac: &gt;0 хоёр шийд, =0 нэг, &lt;0 бодит шийдгүй</li><li>Оройн x: −b / (2a)</li><li>Тойрог: (x − h)² + (y − k)² = r², талбай πr², урт 2πr</li><li>Пифагор: a² + b² = c²; 30-60-90: x, x√3, 2x; 45-45-90: x, x, x√2</li><li>Экспоненциал: y = a(1 ± p/100)ᵗ</li><li>Хувийн өөрчлөлт: (шинэ − хуучин)/хуучин × 100%</li></ul>"
+    },
+    {
+      "id": "g2",
+      "tag": "R&W",
+      "title": "Грамматикийн хураангуй",
+      "body": "<ul><li>; — хоёр бүтэн өгүүлбэр</li><li>: — бүтэн өгүүлбэрийн дараа жагсаалт/тайлбар</li><li>Таслал + FANBOYS (for, and, nor, but, or, yet, so) — хоёр бүтэн өгүүлбэр</li><li>Нэмэлт мэдээллийг хоёр талаас нь ижил тэмдгээр хаа (, … , эсвэл — … —)</li><li>its = түүний, it’s = it is</li><li>Өгүүлэгдэхүүн ба үйл үгийн хооронд ганц таслал тавихгүй</li></ul>"
+    },
+    {
+      "id": "g3",
+      "tag": "Тест",
+      "title": "Тестийн өдрийн бэлтгэл",
+      "body": "<ul><li>Bluebook апп-аа урьдчилан суулгаж, бүтэн практик тест хий</li><li>Төхөөрөмжөө цэнэглэ, цэнэглэгчээ авч яв</li><li>Бүртгэлийн хуудас, иргэний үнэмлэх/паспорт</li><li>Хариултгүй асуулт үлдээхгүй — буруу хариултад оноо хасагдахгүй</li><li>Модуль 1 сайн хийвэл модуль 2 хэцүү болж, өндөр оноо авах боломж нээгдэнэ</li></ul>"
+    }
+  ],
+  "links": [
+    [
+      "Bluebook — албан ёсны тестийн апп",
+      "Дижитал SAT-ын бүтэн практик тестүүд.",
+      "https://bluebook.collegeboard.org"
+    ],
+    [
+      "SAT Suite — College Board",
+      "Тестийн бүтэц, бүртгэл, оноо.",
+      "https://satsuite.collegeboard.org/sat"
+    ],
+    [
+      "Үнэгүй практик тестүүд",
+      "College Board-ын албан ёсны практик тест.",
+      "https://satsuite.collegeboard.org/sat/practice-preparation/practice-tests"
+    ],
+    [
+      "SAT Suite Educator Question Bank",
+      "College Board-ын албан ёсны асуултын сан — үнэгүй, бүртгэлгүй.",
+      "https://satsuitequestionbank.collegeboard.org/"
+    ],
+    [
+      "Khan Academy — Digital SAT",
+      "Үнэгүй видео хичээл ба дасгал.",
+      "https://www.khanacademy.org/digital-sat"
+    ],
+    [
+      "Desmos Graphing Calculator",
+      "Тестэд суулгагдсан тооны машин.",
+      "https://www.desmos.com/calculator"
+    ]
+  ],
+  "tips": [
+    [
+      "Асуултаа эхэлж уншаарай",
+      "Юуг олохоо мэдэж байвал эхээс хэрэгтэй хэсгээ хурдан олно."
+    ],
+    [
+      "Нотолгоогоо олоорой",
+      "Сонгосон хариултаа эхийн аль хэсгээр баталж болохыг шалгаарай."
+    ],
+    [
+      "Үгийн утгыг нягтлаарай",
+      "«Always», «never», «completely» гэсэн үг таарвал эхэд үнэхээр ийм хатуу дүгнэлт хийсэн эсэхийг бодоорой."
+    ],
+    [
+      "Сонголтоо цөөлөөрэй",
+      "Эхтэй зөрж байгаа хариултуудыг эхлээд хасчихвал үлдсэнийг нь харьцуулахад хялбар болно."
+    ],
+    [
+      "Цагаа хуваарилаарай",
+      "Унших, бичих хэсгийн нэг модульд 27 асуулт, 32 минут бий. Нэг асуултад дунджаар 71 секунд ногдоно."
+    ]
+  ],
+  "quizzes": {
+    "math": {
+      "name": "Math сорил",
+      "tag": "8 асуулт",
+      "d": "Алгебр, функц, хувь, геометр",
+      "qs": [
+        {
+          "q": "If 3x + 7 = 22, what is the value of x?",
+          "o": [
+            "3",
+            "5",
+            "7",
+            "15"
+          ],
+          "a": 1,
+          "e": "Хоёр талаас 7-г хасвал 3x = 15, дараа нь 3-т хуваавал x = 5."
+        },
+        {
+          "q": "For what value of x does the function f(x) = (x − 4)(x + 2) reach its minimum?",
+          "o": [
+            "−2",
+            "1",
+            "4",
+            "−1"
+          ],
+          "a": 1,
+          "e": "Тэгүүд 4 ба −2. Орой нь яг дунд нь: (4 + (−2)) / 2 = 1."
+        },
+        {
+          "q": "An $80 item is discounted by 25%, and then a 10% sales tax is added to the discounted price. What is the final price?",
+          "o": [
+            "66$",
+            "64$",
+            "70$",
+            "62$"
+          ],
+          "a": 0,
+          "e": "80 × 0.75 = 60, 60 × 1.10 = 66$. Хувиудыг нэмж 15% хасах нь буруу (68$)."
+        },
+        {
+          "q": "If x + y = 10 and x − y = 4, what is the value of x?",
+          "o": [
+            "3",
+            "6",
+            "7",
+            "14"
+          ],
+          "a": 2,
+          "e": "Нэмбэл 2x = 14 → x = 7."
+        },
+        {
+          "q": "What is the slope of the line that passes through the points (0, 3) and (2, 7)?",
+          "o": [
+            "2",
+            "4",
+            "3",
+            "1/2"
+          ],
+          "a": 0,
+          "e": "Налалт = (y₂ − y₁)/(x₂ − x₁) = (7 − 3)/(2 − 0) = 4/2 = 2."
+        },
+        {
+          "q": "A village has a population of 500. If the population increases by 20% each year, what will the population be after 2 years?",
+          "o": [
+            "700",
+            "720",
+            "600",
+            "740"
+          ],
+          "a": 1,
+          "e": "500 × 1.2 × 1.2 = 720. (700 бол шугаман өсөлт гэж тооцсон алдаа.)"
+        },
+        {
+          "q": "What is the radius of the circle x² + y² − 6x + 8y = 0?",
+          "o": [
+            "5",
+            "25",
+            "10",
+            "√7"
+          ],
+          "a": 0,
+          "e": "Бүтэн квадрат болгоно: (x − 3)² + (y + 4)² = 9 + 16 = 25, тиймээс радиус r = √25 = 5. (25 бол r², радиус биш.)"
+        },
+        {
+          "q": "If 4ˣ = 64, what is the value of x?",
+          "o": [
+            "3",
+            "4",
+            "16",
+            "8"
+          ],
+          "a": 0,
+          "e": "4³ = 64 тул x = 3."
+        }
+      ]
+    },
+    "rw": {
+      "name": "Reading & Writing сорил",
+      "tag": "8 асуулт",
+      "d": "Дүрэм, цэг таслал, үг, гол санаа",
+      "qs": [
+        {
+          "q": "The team of scientists ___ studying the glacier since 2019.",
+          "o": [
+            "has been",
+            "have been",
+            "are",
+            "were"
+          ],
+          "a": 0,
+          "e": "Өгүүлэгдэхүүн нь «team» (ганц тоо), «since 2019» тул present perfect: has been."
+        },
+        {
+          "q": "Neither the coach nor the players ___ ready for the early bus.",
+          "o": [
+            "was",
+            "were",
+            "is",
+            "has been"
+          ],
+          "a": 1,
+          "e": "Neither…nor үед ойрхон өгүүлэгдэхүүн «players» (олон тоо) → were."
+        },
+        {
+          "q": "The Naadam festival features three traditional sports___ wrestling, horse racing, and archery.",
+          "o": [
+            ":",
+            ";",
+            ",",
+            " and"
+          ],
+          "a": 0,
+          "e": "Бүтэн өгүүлбэрийн дараа жагсаалт оруулахад хоёр цэг (:) хэрэглэнэ."
+        },
+        {
+          "q": "Which choice is most concise? “The two students ___ on the project.”",
+          "o": [
+            "collaborated together",
+            "collaborated",
+            "worked together collaboratively",
+            "jointly collaborated together"
+          ],
+          "a": 1,
+          "e": "«collaborate» гэдэг нь аль хэдийн «хамтдаа ажиллах». «together» нэмэх нь давхардал."
+        },
+        {
+          "q": "Known for her meticulous notes, the historian rarely missed a detail. “Meticulous” most nearly means",
+          "o": [
+            "extremely careful",
+            "very fast",
+            "rarely used",
+            "colorful"
+          ],
+          "a": 0,
+          "e": "«Нэг ч нарийн зүйлийг алгасдаггүй» гэсэн нотолгоо байна → маш нямбай (extremely careful)."
+        },
+        {
+          "q": "The Gobi receives very little rain. ___, many plants there have deep roots to reach groundwater.",
+          "o": [
+            "Therefore",
+            "However",
+            "Similarly",
+            "Instead"
+          ],
+          "a": 0,
+          "e": "Бороо бага → (үр дүнд нь) гүн үндэстэй. Шалтгаан-үр дүн: Therefore."
+        },
+        {
+          "q": "All three ___ projects were displayed at the science fair.",
+          "o": [
+            "student’s",
+            "students’",
+            "students",
+            "student’s’"
+          ],
+          "a": 1,
+          "e": "Гурван сурагч (олон тоо) эзэмшиж байгаа тул students’ — s-ийн араас апостроф."
+        },
+        {
+          "q": "“Herders have long read the sky to predict weather. Recently, some combine these signs with smartphone forecasts and find the two together helpful.” The text mainly suggests that",
+          "o": [
+            "traditional and modern methods can work together",
+            "smartphones have replaced traditional knowledge",
+            "the sky is no longer useful for forecasting",
+            "herders dislike new technology"
+          ],
+          "a": 0,
+          "e": "«the two together helpful» — хоёр аргыг хослуулах нь тустай гэсэн гол санаа."
+        }
+      ]
+    },
+    "mix": {
+      "name": "Холимог сорил",
+      "tag": "10 асуулт",
+      "d": "Math + R&W санамсаргүй",
+      "qs": null
+    }
+  }
+}

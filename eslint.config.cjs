@@ -1,0 +1,2 @@
+const globals = require('globals')
+module.exports=[{ignores:['web/qr.vendor.js']},{files:['web/*.js','tools/*.cjs'],languageOptions:{sourceType:'script',globals:{...globals.browser,...globals.node}},rules:{'no-unreachable':'error','no-constant-condition':'error','no-duplicate-case':'error','no-cond-assign':'error','no-dupe-keys':'error','no-redeclare':'error','no-unsafe-finally':'error','no-self-assign':'error','valid-typeof':'error'}}]

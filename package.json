@@ -1,0 +1,23 @@
+{
+  "name": "nomad-sat",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": {
+    "migrate": "python3 tools/migrate.py",
+    "validate": "python3 tools/validate.py",
+    "build": "python3 tools/build.py",
+    "start": "python3 -m http.server 3000 --bind 0.0.0.0 --directory dist",
+    "lint": "eslint web/*.js tools/*.cjs",
+    "test": "node --test tests/*.test.cjs && python3 tests/content.py",
+    "browser": "python3 tests/browser.py && python3 tests/study.py && python3 tests/portable.py"
+  },
+  "devDependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "eslint": "^9.39.5",
+    "globals": "^17.15.0",
+    "mathjs": "^15.3.0"
+  },
+  "dependencies": {
+    "qrcode-generator": "^1.4.4"
+  }
+}

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="mn"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nomad SAT · Агуулга засах</title>
+<style>
+body{font:16px/1.55 system-ui,sans-serif;background:#081b32;color:#eaf4ff;max-width:880px;margin:4% auto;padding:0 5% 60px}
+header,section{padding:24px;background:#102943;border:1px solid #32516b;border-radius:16px;margin-bottom:20px}h1{letter-spacing:-1px}strong,b{color:#63e8d4}
+input,button,textarea,select{display:block;box-sizing:border-box;width:100%;font:inherit;padding:10px;border-radius:9px;border:1px solid #46718b;background:#081b32;color:white;margin:7px 0 14px}textarea{min-height:85px;resize:vertical}button{cursor:pointer;width:auto;background:#50e3ce;font-weight:700;color:#081b32;display:inline-block}button:disabled{opacity:.5}
+.row{display:flex;flex-wrap:wrap;gap:12px}label{display:block;font-weight:600}label input[type=checkbox]{display:inline;width:20px;height:20px;vertical-align:middle}#status{color:#ffcf88}p{color:#bad0e4}small{font-weight:400}
+</style>
+<h1>Nomad <strong>SAT</strong> · Агуулга засах</h1>
+<header>
+<p>Задалсан төслийн <b>content</b> хавтсаас файл сонгоорой. Өөрчлөлт зөвхөн энэ цонхонд хийгдэнэ. Татсан файлаа ижил нэрээр нь солин хадгалаад <b>rebuild.py</b> ажиллуулна.</p>
+<details><summary>Аль файлыг сонгох вэ?</summary>
+<ul><li>Шинэ бодлого оруулахад <b>new.json</b></li><li>Хуучин бодлого шалгахад <b>math.json</b> эсвэл <b>reading.json</b></li><li>Хичээлд <b>lessons.json эсвэл extra-lessons.json</b>, үгийн санд <b>vocabulary.txt</b>, <b>english.txt</b>, <b>formulas.txt</b>, графикийн хичээлд <b>academy.txt</b></li><li>PDF нэмэхдээ төслийн <b>web/files</b> хавтсанд .pdf файлаа хуулна. Сайтыг дахин бэлтгэхэд Материал хэсэгт автоматаар нэмэгдэнэ.</li></ul>
+</details>
+<label>Засах файл<input type="file" accept=".json,.txt" id="file"></label>
+<div id="status" role="status"></div>
+</header>
+<section id="panel" hidden>
+<label>Дугаар, үг, сэдвээр хайх<input id="search" type="search"></label>
+<label id="pending"><input type="checkbox" id="only"> Хүн шалгаагүй бодлогууд</label>
+<label>Бичлэг сонгох<select id="choose"></select></label>
+<button id="add">+ Шинээр нэмэх</button>
+<form id="form"></form>
+<div class="row"><button id="apply">Засварыг оруулах</button><button id="save">Бүтэн файлыг татах</button></div>
+<div role="status" id="notice"></div>
+</section>
+<script>
+const $=id=>document.getElementById(id)
+const names={id:'Дугаар · зайгүй латин үсэг, тоо, зураас',skill:'Сэдэв · англи нэр',difficulty:'Түвшин · 1, 2 эсвэл 3',question_en:'Англи асуулт',question_mn:'Монгол орчуулга',passage:'Эх',choices:'Сонголт · мөр бүрд нэгийг бич. Тоогоор хариулах бол хоосон үлдээ.',correct_answer:'Зөв хариулт · сонголттой яг ижил бичнэ',algebraic_solution_mn:'Алхамчилсан бодолт · хариуг оруулна',hint_mn:'Санамж',vocabulary:'Үгийн сан · англи нэрийг мөр тус бүрд',calculator_solution_mn:'Тооны машинаар шалгах арга',concept_explanation_mn:'Гол ойлголт',common_mistakes_mn:'Түгээмэл алдаа',review_status:'Багш хянасан эсэх',title:'Гарчиг',body:'Хичээл',tag:'Ангилал',ex:'Жишээ',q:'Дасгалын асуулт',o:'Сонголтууд · дөрвөн мөр',a:'Зөв сонголтын дугаар · A=0, B=1, C=2, D=3',e:'Тайлбар'}
+const type={'vocabulary.txt':['Англи үг','Монгол утга','Тайлбар','Жишээ'],'academy.txt':['Гарчиг','Зорилго','Заавар','Графикийн илэрхийллүүд · цэгтэй таслалаар тусгаарлана','Учир','Түгээмэл алдаа','Дасгал','Тоон хариу','Бодолт','Шинэ нөхцөл','Тоон хариу','Бодолт']}
+type['english.txt']=type['vocabulary.txt']
+type['formulas.txt']=['Сэдэв','Томьёо','Жишээ','Хайх үгс']
+const skills=['Linear equations','Linear functions','Systems of equations','Linear inequalities','Quadratics','Exponentials','Functions','Percentages','Ratios & rates','Statistics','Probability','Right triangles','Circles','Area & volume','Lines & angles','Trigonometry']
+let rows=[],file,index,record,typed,unsaved=false
+function list(){
+ const select=$('choose');select.replaceChildren()
+ rows.forEach((r,i)=>{
+ if($('only').checked&&r.review_status!=='pending')return
+ if(!JSON.stringify(r).toLowerCase().includes($('search').value.toLowerCase()))return
+ select.add(new Option((r.id||i+1)+' · '+(r.question_en||r.title||r[0]).slice(0,68),i))
+ })
+ if(select.value!=='')show(+select.value)
+ else{$('form').replaceChildren();index=null}
+}
+function show(i,newRow){
+ index=i;record=structuredClone(newRow||rows[i]);$('form').replaceChildren()
+ const fields=file.endsWith('lessons.json')?{...record,...record.q}:record
+ if(file.endsWith('lessons.json'))fields.q=record.q.q
+ if(['new.json','math.json'].includes(file))for(const k of ['hint_mn','concept_explanation_mn','calculator_solution_mn','common_mistakes_mn','vocabulary']){
+   if(!(k in fields))fields[k]=k==='vocabulary'?[]:''
+ }
+ for(const [k,v] of Object.entries(fields)){
+  if(['validation_status','domain','accepted_answers'].includes(k))continue
+  const label=document.createElement('label')
+  label.textContent=typed?type[file][k]:names[k]||k
+  const options=k==='review_status'?[['pending','Хянаагүй'],['human','Багш хянасан']]:k==='skill'&&v!=='rw'&&file!=='reading.json'?skills.map(s=>[s,s]):null
+  if(['hint_mn','concept_explanation_mn','calculator_solution_mn','common_mistakes_mn','vocabulary'].includes(k))label.textContent+=' · хоосон бол сэдвийн тайлбарыг ашиглана'
+  const el=document.createElement(options?'select':typed||['id','difficulty','correct_answer','skill','a','tag','title'].includes(k)?'input':'textarea')
+  if(options)for(const [key,title] of options)el.add(new Option(title,key))
+  el.value=Array.isArray(v)?v.join('\n'):v
+  if(k==='id'&&i<rows.length)el.readOnly=true
+  el.name=k;label.append(el);$('form').append(label)
+ }
+ $('notice').textContent=''
+}
+$('file').onchange=async()=>{
+ const input=$('file').files[0]
+ if(!input)return
+ $('panel').hidden=true
+ try{
+ file=input.name;typed=!!type[file]
+ if(!typed&&!['math.json','new.json','reading.json','lessons.json','extra-lessons.json'].includes(file))throw Error('Файлын нэрийг шалгаарай.')
+ const s=await input.text()
+ rows=typed?s.trim().split(/\r?\n/).map(l=>l.split('|')):JSON.parse(s)
+ $('only').checked=false;$('search').value=''
+ $('pending').hidden=typed||file.endsWith('lessons.json')
+ $('add').hidden=['math.json','reading.json'].includes(file)
+ $('status').textContent=file+' · '+rows.length+' бичлэг'
+ $('panel').hidden=false;unsaved=false;list()
+ }catch(e){$('status').textContent='Файлыг нээж чадсангүй. '+e.message}
+}
+$('choose').onchange=()=>show(+$('choose').value)
+$('only').onchange=$('search').oninput=list
+$('form').oninput=()=>{unsaved=true}
+$('form').onsubmit=e=>e.preventDefault()
+$('add').onclick=()=>{
+ const lesson={id:'lesson-'+Date.now(),title:'',skill:'Linear equations',tag:'Алгебр',body:'',ex:'',q:{q:'',o:['','','',''],a:0,e:''}}
+ const q={id:'custom-'+(rows.length+1),skill:'Linear equations',difficulty:1,question_en:'',question_mn:'',choices:[],correct_answer:'',hint_mn:'',concept_explanation_mn:'',algebraic_solution_mn:'',calculator_solution_mn:'',common_mistakes_mn:'',vocabulary:['Equation'],review_status:'pending'}
+ show(rows.length,typed?Array(type[file].length).fill(''):file.endsWith('lessons.json')?lesson:q)
+}
+function apply(){
+ if(index===null)return true
+ const next=structuredClone(record)
+ for(const [k,v] of new FormData($('form'))){
+  const obj=file.endsWith('lessons.json')&&['q','o','a','e'].includes(k)?next.q:next
+  const s=v.trim()
+  if(!s&&['hint_mn','concept_explanation_mn','calculator_solution_mn','common_mistakes_mn','vocabulary'].includes(k)){delete obj[k]; continue}
+  if((!s&&k!=='choices')||(typed&&s.includes('|'))){$('notice').textContent='Энэ талбарыг шалгаарай. '+(names[k]||type[file]?.[k]);return false}
+  obj[k]=Array.isArray(obj[k])?s.split('\n').map(a=>a.trim()).filter(Boolean):typeof obj[k]==='number'?Number(s):s
+ }
+ if(next.id&&(!/^[a-z][a-z0-9-]+$/.test(next.id)||rows.some((r,i)=>i!==index&&r.id===next.id))){$('notice').textContent='Давхардаагүй дугаар сонгоорой.';return false}
+ if(next.choices){
+  if(next.choices.length&&(!next.choices.includes(next.correct_answer)||next.choices.length!==4||new Set(next.choices).size!==4)){$('notice').textContent='Дөрвөн ялгаатай сонголтын нэг нь зөв хариулттай яг ижил байх ёстой.';return false}
+  if(next.accepted_answers&&next.correct_answer!==record.correct_answer)next.accepted_answers=[next.correct_answer]
+ }
+ rows[index]=next;unsaved=true
+ const i=index;list();if([...$('choose').options].some(o=>+o.value===i)){$('choose').value=i;show(i)}
+ $('notice').textContent='Засварыг орууллаа. Файлаа татаж хадгалаарай.'
+ return true
+}
+$('apply').onclick=apply
+$('save').onclick=()=>{
+ if(!apply())return
+ const s=typed?rows.map(r=>r.join('|')).join('\n'):JSON.stringify(rows,null,2)
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s+'\n'],{type:'text/plain;charset=utf-8'}));a.download=file;a.click();unsaved=false
+}
+window.onbeforeunload=e=>{if(unsaved){e.preventDefault();e.returnValue=true}}
+</script></html>

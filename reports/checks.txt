@@ -1,0 +1,65 @@
+
+> nomad-sat@3.0.0 validate
+> python3 tools/validate.py
+
+Active 1140 Counter({4: 417, 0: 225, 2: 205, 1: 162, 3: 131}) SPR 37 Repeated patterns 132
+
+> nomad-sat@3.0.0 build
+> python3 tools/build.py
+
+Active 1140 Counter({4: 417, 0: 225, 2: 205, 1: 162, 3: 131}) SPR 37 Repeated patterns 132
+Forms checked · 7 × 98 + 4 × 44, 862 unique IDs
+build bc322b4d6d1c7c total KiB (gzip estimate) 618
+
+> nomad-sat@3.0.0 lint
+> eslint web/*.js tools/*.cjs
+
+
+> nomad-sat@3.0.0 test
+> node --test tests/*.test.cjs && python3 tests/content.py
+
+✔ accepted numeric formats and malformed answers (1.771144ms)
+✔ v1 aliases merge without losing counts, newest outcome wins (0.501013ms)
+✔ misses trigger 1, 3, 7 days, early work does not skip a checkpoint (0.469122ms)
+✔ selection diversifies families and excludes seen items when possible (4.034202ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 138.509106
+Active 1140 Counter({4: 417, 0: 225, 2: 205, 1: 162, 3: 131}) SPR 37 Repeated patterns 132
+Content mutation checks passed
+PASS migration, guided/independent modes, bookmark, self-report, history, SPR and reload
+PASS calculator math, mode isolation, flags, reload, exam expiry, two modules
+PASS offline download, disconnected reload, calculator, lessons, bank, dictionary
+PASS planner, R&W, downloadable Mongolian sheet
+PASS all 15 demos, slider, keyboard, panel resizing
+PASS layout 360
+PASS layout 390
+PASS layout 768
+PASS layout 1366
+PASS cold load, no bank or calculator on home. 220ms/110kBps 2.01 s
+OK
+PASS theme, goal, date, subject filtering, global search, formula search, flashcards and word matching
+PASS full 98/98 via rendered controls, exam isolation, elimination, passage highlights, timer break, report, 1.5x and abandoning after module 1
+PASS mobile sidebar, saved mistake notes, diagnostic, speed and hard practice sets
+PASS study layouts 320
+PASS study layouts 375
+PASS study layouts 768
+PASS study layouts 1024
+PASS study layouts 1440
+OK
+PASS single HTML, one request including scripts/fonts/bank/graph, offline calculator
+PASS editor roundtrip new.json
+PASS editor roundtrip lessons.json
+PASS editor roundtrip extra-lessons.json
+PASS editor roundtrip math.json
+PASS editor roundtrip reading.json
+PASS editor roundtrip vocabulary.txt
+PASS editor roundtrip english.txt
+PASS editor roundtrip formulas.txt
+PASS editor roundtrip academy.txt
+OK
